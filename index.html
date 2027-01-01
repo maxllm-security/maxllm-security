@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="uz" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://js.hcaptcha.com https://hcaptcha.com https://*.hcaptcha.com; style-src 'self' https://hcaptcha.com https://*.hcaptcha.com; frame-src https://hcaptcha.com https://*.hcaptcha.com; connect-src https://api.web3forms.com https://hcaptcha.com https://*.hcaptcha.com; img-src 'self' data:; base-uri 'none'; form-action 'self' https://api.web3forms.com" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="description" content="MaxLLM Security — Manual AI & LLM Penetration Testing, OWASP Top 10 for LLM, RAG Audit va Agentic AI Red Teaming." />
+  <title>MaxLLM Security — AI &amp; LLM Penetration Testing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+
+  <!-- Header -->
+  <header class="border-b border-slate-800 sticky top-0 bg-slate-950/90 backdrop-blur z-50">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="inline-block w-3 h-3 rounded-full bg-emerald-400" aria-hidden="true"></span>
+        <span class="text-xl font-bold tracking-tight">MaxLLM <span class="text-emerald-400">Security</span></span>
+      </div>
+      <div class="flex items-center gap-4 text-sm">
+        <select id="langSelect" aria-label="Til / Язык / Language" class="bg-slate-900 border border-slate-700 rounded-lg px-2 py-2 text-slate-200">
+          <option value="uz">UZ</option>
+          <option value="ru">RU</option>
+          <option value="en">EN</option>
+        </select>
+        <a href="#xizmatlar" class="hidden sm:block text-slate-300 hover:text-white transition">Paketlar</a>
+        <a href="#ariza" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold px-4 py-2 rounded-lg transition">Ariza qoldirish</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="max-w-6xl mx-auto px-4 py-20 text-center">
+    <p class="inline-block text-xs font-semibold uppercase tracking-widest text-emerald-400 bg-emerald-400/10 border border-emerald-400/20 px-3 py-1 rounded-full mb-6">
+      OWASP Top 10 for LLM &amp; MITRE ATLAS
+    </p>
+    <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight mb-6">
+      AI va LLM tizimlaringizni <br class="hidden md:block" />
+      <span class="text-emerald-400">xakerlardan oldin</span> tekshiring
+    </h1>
+    <p class="text-slate-400 max-w-2xl mx-auto text-lg mb-10">
+      Prompt Injection, Data Leakage, Jailbreak va Agentic AI zaifliklarini qoʻlda (manual) aniqlash va professional Audit Report.
+    </p>
+    <div class="flex flex-wrap justify-center gap-4">
+      <a href="#ariza" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-6 py-3 rounded-xl transition">
+        Xizmatga yozilish
+      </a>
+      <a href="https://t.me/MaxLLMSecurity" target="_blank" rel="noopener noreferrer" class="border border-slate-700 hover:border-slate-500 text-slate-200 font-semibold px-6 py-3 rounded-xl transition">
+        Telegram: @MaxLLMSecurity
+      </a>
+    </div>
+  </section>
+
+  <!-- Paketlar -->
+  <section id="xizmatlar" class="max-w-6xl mx-auto px-4 py-16">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-3">Xizmat paketlari</h2>
+    <p class="text-slate-400 text-center mb-14 max-w-xl mx-auto">
+      Loyihangiz hajmiga mos paketni tanlang — u avtomatik ravishda ariza formasiga qoʻyiladi.
+    </p>
+
+    <div class="grid md:grid-cols-3 gap-8 items-center">
+      <!-- Quick Scan -->
+      <div class="bg-slate-900/80 border border-slate-800 hover:border-slate-700 rounded-2xl p-7 flex flex-col transition">
+        <div class="mb-4">
+          <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Tezkor start</span>
+          <h3 class="text-2xl font-bold mt-1">Quick Scan</h3>
+          <p class="text-slate-400 text-sm mt-1">AI Chatbot Tezkor Auditi · 1–2 kun</p>
+        </div>
+        <div class="text-4xl font-extrabold text-white mb-6">$300</div>
+        <ul class="space-y-3 text-sm text-slate-300 mb-8 flex-1">
+          <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span> Direct &amp; Indirect Prompt Injection</li>
+          <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span> Jailbreaking &amp; Guardrail tekshiruvi</li>
+          <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span> System Prompt sizib chiqishi</li>
+          <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span> Qisqa PDF Audit Report</li>
+        </ul>
+        <button type="button" data-pkg="quick"
+          class="pkg-btn w-full py-3 rounded-xl border border-slate-700 text-slate-200 hover:border-emerald-500 hover:text-emerald-400 font-semibold transition">
+          Quick Scan tanlash
+        </button>
+      </div>
+
+      <!-- Full Audit (Ajralib turadigan asosiy paket) -->
+      <div class="relative bg-gradient-to-b from-emerald-950/80 via-slate-900 to-slate-900 border-2 border-emerald-400 rounded-3xl p-8 flex flex-col md:scale-105 shadow-2xl shadow-emerald-500/20 z-10">
+        <div class="absolute -top-4 left-1/2 -translate-x-1/2">
+          <span class="bg-emerald-400 text-slate-950 text-xs font-extrabold uppercase tracking-wider px-4 py-1.5 rounded-full shadow-lg shadow-emerald-400/30 whitespace-nowrap">
+            ★ Eng mashhur · Tavsiya etiladi
+          </span>
+        </div>
+        <div class="mb-4 mt-2">
+          <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Optimal tanlov</span>
+          <h3 class="text-2xl font-extrabold text-white mt-1">Full Audit</h3>
+          <p class="text-slate-300 text-sm mt-1">LLM &amp; RAG Chuqur Pentesti · 4–7 kun</p>
+        </div>
+        <div class="flex items-baseline gap-2 mb-6">
+          <span class="text-5xl font-extrabold text-emerald-400">$800</span>
+          <span class="text-slate-400 text-sm">/ toʻliq audit</span>
+        </div>
+        <ul class="space-y-3 text-sm text-slate-100 mb-8 flex-1">
+          <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span> <span><strong>Quick Scan</strong> dagi barcha tekshiruvlar</span></li>
+          <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span> OWASP Top 10 for LLM toʻliq manual audit</li>
+          <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span> RAG baza &amp; API Data Leakage testi</li>
+          <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span> Insecure Output Handling (XSS/SQLi)</li>
+          <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span> Toʻliq PDF Report + <strong>1 marta bepul Re-test</strong></li>
+        </ul>
+        <button type="button" data-pkg="full"
+          class="pkg-btn w-full py-3.5 rounded-xl bg-emerald-400 hover:bg-emerald-300 text-slate-950 font-extrabold shadow-lg shadow-emerald-400/20 transition">
+          Full Audit tanlash →
+        </button>
+      </div>
+
+      <!-- Enterprise / Agentic AI Red Teaming -->
+      <div class="bg-slate-900/80 border border-slate-800 hover:border-purple-500/50 rounded-2xl p-7 flex flex-col transition">
+        <div class="mb-4">
+          <span class="text-xs font-semibold uppercase tracking-wider text-purple-400">Korporativ</span>
+          <h3 class="text-2xl font-bold mt-1">Enterprise / Agentic AI Red Teaming</h3>
+          <p class="text-slate-400 text-sm mt-1">Murakkab AI agentlar va banklar · 1–2 hafta</p>
+        </div>
+        <div class="text-4xl font-extrabold text-white mb-6">+$2,000</div>
+        <ul class="space-y-3 text-sm text-slate-300 mb-8 flex-1">
+          <li class="flex items-start gap-2"><span class="text-purple-400 font-bold">✓</span> Full Audit dagi barcha tekshiruvlar</li>
+          <li class="flex items-start gap-2"><span class="text-purple-400 font-bold">✓</span> Excessive Agency &amp; Tool Abuse</li>
+          <li class="flex items-start gap-2"><span class="text-purple-400 font-bold">✓</span> Koʻp bosqichli Red Teaming ssenariylari</li>
+          <li class="flex items-start gap-2"><span class="text-purple-400 font-bold">✓</span> Jamoa bilan yopiq taqdimot + Re-test</li>
+        </ul>
+        <button type="button" data-pkg="enterprise"
+          class="pkg-btn w-full py-3 rounded-xl border border-purple-500/50 text-purple-300 hover:bg-purple-500 hover:text-white font-semibold transition">
+          Enterprise tanlash
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-6xl mx-auto px-4 py-16">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-10">Qanday ishlaymiz</h2>
+    <ol class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <li class="step bg-slate-900/80 border border-slate-800 rounded-2xl p-6"><span class="text-emerald-400 font-extrabold text-2xl">01</span><h3 class="font-bold mt-3 mb-1">Ariza</h3><p class="text-slate-400 text-sm">Loyihangiz haqida qisqacha yozasiz.</p></li>
+      <li class="step bg-slate-900/80 border border-slate-800 rounded-2xl p-6"><span class="text-emerald-400 font-extrabold text-2xl">02</span><h3 class="font-bold mt-3 mb-1">Kelishuv</h3><p class="text-slate-400 text-sm">Test doirasi va NDA kelishiladi.</p></li>
+      <li class="step bg-slate-900/80 border border-slate-800 rounded-2xl p-6"><span class="text-emerald-400 font-extrabold text-2xl">03</span><h3 class="font-bold mt-3 mb-1">Manual test</h3><p class="text-slate-400 text-sm">Tizim ruxsat berilgan doirada tekshiriladi.</p></li>
+      <li class="step bg-slate-900/80 border border-slate-800 rounded-2xl p-6"><span class="text-emerald-400 font-extrabold text-2xl">04</span><h3 class="font-bold mt-3 mb-1">Hisobot</h3><p class="text-slate-400 text-sm">Topilmalar va tuzatish tavsiyalari topshiriladi.</p></li>
+    </ol>
+  </section>
+
+  <!-- Ariza formasi -->
+  <section id="ariza" class="max-w-2xl mx-auto px-4 py-16">
+    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 md:p-8">
+      <h2 class="text-2xl font-bold mb-2">Xizmatga yozilish</h2>
+      <p class="text-slate-400 text-sm mb-4">Maʼlumotlaringizni qoldiring — sizga tez orada aloqaga chiqamiz.</p>
+
+      <div class="bg-amber-500/10 border border-amber-500/30 text-amber-200 text-xs rounded-xl p-3 mb-6">
+        <strong>Xavfsizlik eslatmasi:</strong> Bu formaga API kalitlar, tokenlar, parollar yoki NDA imzolanmagan maxfiy maʼlumotlarni yozmang.
+      </div>
+
+      <noscript><p class="text-red-400 text-sm mb-4">Forma ishlashi uchun JavaScript’ni yoqing yoki Telegram’da @MaxLLMSecurity ga yozing.</p></noscript>
+      <form id="auditForm" class="space-y-4" method="post" novalidate>
+
+        <!-- Honeypot (botlarni ushlash uchun) -->
+        <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" />
+
+        <div>
+          <label for="packageSelect" class="block text-sm font-medium text-slate-300 mb-1">Xizmat paketi *</label>
+          <select id="packageSelect" name="Xizmat_Paketi" required
+            class="w-full bg-slate-950 border border-slate-700 focus:border-emerald-500 rounded-xl px-4 py-3 text-slate-100 outline-none">
+            <option value="Quick Scan — $300">Quick Scan — $300</option>
+            <option value="Full Audit — $800" selected>Full Audit — $800 (Tavsiya etiladi)</option>
+            <option value="Enterprise / Agentic AI Red Teaming — +$2,000">Enterprise / Agentic AI Red Teaming — +$2,000</option>
+          </select>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-4">
+          <div>
+            <label for="clientName" class="block text-sm font-medium text-slate-300 mb-1">Ismingiz *</label>
+            <input id="clientName" type="text" name="Ism" required maxlength="80" placeholder="Masalan: Sardor"
+              class="w-full bg-slate-950 border border-slate-700 focus:border-emerald-500 rounded-xl px-4 py-3 text-slate-100 outline-none" />
+          </div>
+          <div>
+            <label for="clientCompany" class="block text-sm font-medium text-slate-300 mb-1">Kompaniya / Loyiha nomi</label>
+            <input id="clientCompany" type="text" name="Kompaniya" maxlength="100" placeholder="Masalan: Fintech AI"
+              class="w-full bg-slate-950 border border-slate-700 focus:border-emerald-500 rounded-xl px-4 py-3 text-slate-100 outline-none" />
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-4">
+          <div>
+            <label for="clientEmail" class="block text-sm font-medium text-slate-300 mb-1">Gmail / Email *</label>
+            <input id="clientEmail" type="email" name="email" required maxlength="120" placeholder="name@gmail.com"
+              class="w-full bg-slate-950 border border-slate-700 focus:border-emerald-500 rounded-xl px-4 py-3 text-slate-100 outline-none" />
+          </div>
+          <div>
+            <label for="clientPhone" class="block text-sm font-medium text-slate-300 mb-1">Telefon raqam *</label>
+            <input id="clientPhone" type="tel" name="Telefon" required maxlength="30" placeholder="+998 90 123 45 67"
+              class="w-full bg-slate-950 border border-slate-700 focus:border-emerald-500 rounded-xl px-4 py-3 text-slate-100 outline-none" />
+          </div>
+        </div>
+
+        <div>
+          <label for="clientTg" class="block text-sm font-medium text-slate-300 mb-1">Telegram username</label>
+          <input id="clientTg" type="text" name="Telegram" maxlength="50" placeholder="@username"
+            class="w-full bg-slate-950 border border-slate-700 focus:border-emerald-500 rounded-xl px-4 py-3 text-slate-100 outline-none" />
+        </div>
+
+        <div>
+          <label for="clientNotes" class="block text-sm font-medium text-slate-300 mb-1">AI / LLM tizimingiz haqida qisqacha</label>
+          <textarea id="clientNotes" name="Izoh" rows="3" maxlength="1000" placeholder="Sayt havolasi, chatbot turi (RAG, Telegram bot, API)..."
+            class="w-full bg-slate-950 border border-slate-700 focus:border-emerald-500 rounded-xl px-4 py-3 text-slate-100 outline-none"></textarea>
+        </div>
+
+        <div class="h-captcha" data-sitekey="50b2fe65-b00b-4b9e-ad62-3ba471098be2" data-theme="dark"></div>
+
+        <button id="submitBtn" type="submit"
+          class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold py-3.5 rounded-xl transition disabled:opacity-60">
+          Arizani yuborish
+        </button>
+
+        <div id="formStatus" role="status" aria-live="polite" class="hidden text-center text-sm font-medium rounded-xl p-3"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800 py-8 text-center text-slate-500 text-sm">
+    <p>© 2027 MaxLLM Security. Manual AI &amp; LLM Penetration Testing.</p>
+    <p class="mt-2">
+      <a href="https://t.me/MaxLLMSecurity" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">@MaxLLMSecurity</a>
+    </p>
+  </footer>
+
+  <script src="i18n.js" defer></script>
+  <script src="app.js" defer></script>
+  <script src="https://js.hcaptcha.com/1/api.js" async defer></script>
+</body>
+</html>
